@@ -17,6 +17,7 @@
 | Project | Description | Demo |
 |---|---|---|
 | [**Taskline**](https://github.com/tikacrazy/taskline) | A Windows-style taskbar for macOS: one button per window, Start menu, system tray, live previews | [⬇️ Download](https://github.com/tikacrazy/taskline/releases/latest) |
+| [**Menuline**](https://github.com/tikacrazy/menuline) | Hide the menu bar icons you don't need: one click, no permissions | [⬇️ Download](https://github.com/tikacrazy/menuline/releases/latest) |
 
 <!-- Thêm dự án mới vào bảng trên mỗi khi ra mắt -->
 
