@@ -14,10 +14,17 @@
 
 ## 📦 Featured projects
 
-| Project | Description | Demo |
+| Project | Description | Get it |
 |---|---|---|
-| [**Taskline**](https://github.com/tikacrazy/taskline) | A Windows-style taskbar for macOS: one button per window, Start menu, system tray, live previews | [⬇️ Download](https://github.com/tikacrazy/taskline/releases/latest) |
-| [**Menuline**](https://github.com/tikacrazy/menuline) | Hide the menu bar icons you don't need: one click, no permissions | [⬇️ Download](https://github.com/tikacrazy/menuline/releases/latest) |
+| [**Taskline**](https://github.com/tikacrazy/taskline) ![v1.1.0](https://img.shields.io/github/v/release/tikacrazy/taskline?style=flat-square&label=&color=4F46E5) | A Windows-style taskbar for macOS: one button per window, Start menu with app search, live previews, keyboard shortcuts, auto-hide. Event-driven, under 1% CPU when idle | [🌐 Website](https://tikacrazy.github.io/taskline/) · [⬇️ Download](https://github.com/tikacrazy/taskline/releases/latest) |
+| [**Menuline**](https://github.com/tikacrazy/menuline) ![v1.1.0](https://img.shields.io/github/v/release/tikacrazy/menuline?style=flat-square&label=&color=0EA5E9) | Hide the menu bar icons you don't need: one click or ⌃⌥M, show on hover, an "always hidden" section, notch warning. No permissions | [🌐 Website](https://tikacrazy.github.io/menuline/) · [⬇️ Download](https://github.com/tikacrazy/menuline/releases/latest) |
+
+🍺 Both Mac apps are also on Homebrew:
+
+```bash
+brew tap tikacrazy/tap && brew trust tikacrazy/tap
+brew install --cask taskline menuline
+```
 
 <!-- Thêm dự án mới vào bảng trên mỗi khi ra mắt -->
 
