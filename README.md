@@ -37,12 +37,10 @@
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tikacrazy&layout=compact&hide_border=true" alt="Top languages" />
 </p>
 
-## ☕ Support my work
+## ⭐ Support my work
 
-All my projects are free. If one of them saves you time, a small donation keeps me shipping more:
+All my projects are free and open source. If one of them saves you time:
 
-<!-- TODO: thay link thật vào đây -->
-- ☕ Ko-fi / Buy Me a Coffee: _coming soon_
-- 🇻🇳 Chuyển khoản / Momo: _QR coming soon_
-
-⭐ Starring a repo is free and helps a lot too!
+- ⭐ Star the repo: it's free and helps others find it
+- 🐛 Report bugs or suggest features in the repo's issues
+- 📣 Share it with someone who might find it useful
