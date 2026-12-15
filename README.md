@@ -23,6 +23,8 @@
 | [**Shotline**](https://github.com/tikacrazy/shotline) ![latest version](https://img.shields.io/github/v/release/tikacrazy/shotline?style=flat-square&label=&color=8B5CF6) | Screenshots without the cloud: select an area or window, add arrows, boxes and pixelate, copy, save or pin it, and grab text (Vietnamese too) with ⌃⌥T | [🌐 Website](https://tikacrazy.github.io/shotline/) · [⬇️ Download](https://github.com/tikacrazy/shotline/releases/latest) |
 | [**Speedline**](https://github.com/tikacrazy/speedline) ![latest version](https://img.shields.io/github/v/release/tikacrazy/speedline?style=flat-square&label=&color=F59E0B) | A Chrome extension that plays every video at your speed: remembers each site, S/D/R keyboard shortcuts, keeps your speed when a site resets it, post dates on Facebook Reels | [🌐 Website](https://tikacrazy.github.io/speedline/) · [⬇️ Download](https://github.com/tikacrazy/speedline/releases/latest) |
 
+👋 **New here?** The [getting started guide](help/getting-started.md) ([Tiếng Việt](help/getting-started.vi.md)) shows how to install the apps, what to do first in each one, all the shortcuts, and how to remove them.
+
 ⚡ **Install all five Mac apps at once** (or update them later) with one line in Terminal:
 
 ```bash

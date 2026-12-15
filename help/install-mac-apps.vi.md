@@ -2,6 +2,8 @@
 
 [English](install-mac-apps.md) · **Tiếng Việt**
 
+> Mới dùng lần đầu? Bắt đầu với [hướng dẫn bắt đầu](getting-started.vi.md).
+
 Hướng dẫn này dùng cho [Taskline](https://github.com/tikacrazy/taskline), [Menuline](https://github.com/tikacrazy/menuline), [Crispline](https://github.com/tikacrazy/crispline), [Clipline](https://github.com/tikacrazy/clipline) và [Shotline](https://github.com/tikacrazy/shotline). Các app này miễn phí, mã nguồn mở và chưa được Apple chứng nhận (muốn được chứng nhận phải trả phí tài khoản nhà phát triển Apple). Vì vậy macOS sẽ hỏi bạn xác nhận hai việc mà app trên App Store không cần:
 
 1. Bạn có muốn mở app này không, **chỉ lần đầu**.

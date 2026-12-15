@@ -2,6 +2,8 @@
 
 **English** · [Tiếng Việt](install-mac-apps.vi.md)
 
+> New to these apps? Start with the [getting started guide](getting-started.md).
+
 This guide covers [Taskline](https://github.com/tikacrazy/taskline), [Menuline](https://github.com/tikacrazy/menuline), [Crispline](https://github.com/tikacrazy/crispline), [Clipline](https://github.com/tikacrazy/clipline) and [Shotline](https://github.com/tikacrazy/shotline). They are free, open source, and not notarized by Apple (notarization needs a paid Apple developer account). So macOS asks you to confirm two things that it doesn't ask for App Store apps:
 
 1. That you want to open the app at all, the **first time only**.
