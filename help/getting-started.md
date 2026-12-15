@@ -41,11 +41,10 @@ Open **Applications** in Finder and double-click each app. Its icon appears in t
 | **Menuline** | Two small items appear in the menu bar: a divider **\|** and an arrow **‹ ›**. Hold **⌘** and drag the icons you don't need to the **left of the divider**, then click the arrow to hide them. |
 | **Crispline** | Connect an external display, click the **display icon** in the menu bar and pick a size under your display. Click **Keep** when asked; if the screen looks wrong, just wait 15 seconds and it goes back. |
 | **Clipline** | Copy a few things as usual, then press **⌃⌥V**, pick one and press **Return**. The first time, it asks for Accessibility access so it can paste for you. Without it, the item is copied and you press ⌘V yourself. |
-| **Shotline** | Press **⌃⌥S** and drag over part of the screen. The first time, it asks for **Screen Recording** access: turn it on, then quit and reopen Shotline (its Settings has a **Quit & Reopen** button). |
+| **Shotline** | Press **⇧⌘2** and drag over part of the screen. The first time, it asks for **Screen Recording** access: turn it on, then quit and reopen Shotline (its Settings has a **Quit & Reopen** button). |
 
 macOS asks for these permissions because these apps work with other apps' windows or the screen. Each one is explained, step by step, in the [permissions guide](install-mac-apps.md), together with what to do if a switch is on but the app still can't do its job.
 
-> ⚠️ **Taskline and Shotline together:** both use **⌃⌥S** and **⌃⌥T** by default (Taskline: Start menu and show/hide taskbar; Shotline: screenshot and text capture). If you use both, open **Shotline → Settings → Shortcuts** and pick other keys, for example **⇧⌘2** for screenshots.
 
 ## 3. Keyboard shortcuts at a glance
 
@@ -60,8 +59,8 @@ macOS asks for these permissions because these apps work with other apps' window
 | Menuline | ⌃⌥M | Show or hide the hidden icons |
 | Crispline | ⌃⌥⌘↑ / ⌃⌥⌘↓ | Brighter / darker (the display under the pointer) |
 | Clipline | ⌃⌥V | Open the clipboard history (type to search, Return to paste, ⌘1–9 for the first nine) |
-| Shotline | ⌃⌥S | Take a screenshot: drag an area or click a window |
-| | ⌃⌥T | Copy the text in an area of the screen |
+| Shotline | ⇧⌘2 | Take a screenshot: drag an area or click a window |
+| | ⌥⌘T | Copy the text in an area of the screen |
 | | ⌃⌥⇧T | Copy the text in the same area again |
 
 Most shortcuts can be changed or turned off in each app's **Settings** (click its menu bar icon, then **Settings…**).
@@ -95,6 +94,6 @@ rm -rf ~/Library/Application\ Support/Clipline
 
 **I can't see an app's icon in the menu bar.** The menu bar may be full: on MacBooks with a notch, icons that don't fit are hidden behind the notch. Use Menuline to hide the icons you don't need, or quit some apps. If Menuline is hiding the icon, click its arrow **‹ ›** or press **⌃⌥M**. You can always open an app's Settings by opening the app again from Applications.
 
-**A shortcut doesn't work.** Another app may be using the same keys (see the Taskline and Shotline note above). Pick another shortcut in the app's Settings.
+**A shortcut doesn't work.** Another app may be using the same keys. Pick another shortcut in the app's Settings.
 
 **Something else is wrong.** Open an issue on the app's GitHub page (**Issues → New issue**) with your macOS version and what you see. Screenshots help.

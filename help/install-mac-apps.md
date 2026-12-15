@@ -60,7 +60,7 @@ If the app isn't in the list, click **+** at the bottom, pick the app in **Appli
 
 ## 3. Allow Screen Recording (Shotline)
 
-Shotline asks the first time you press `⌃⌥S` or `⌃⌥T`. To turn it on:
+Shotline asks the first time you press `⇧⌘2` or `⌥⌘T`. To turn it on:
 
 1. Click **Open Settings** in the message, or open **System Settings → Privacy & Security → Screen & System Audio Recording** yourself.
 2. Turn on the switch next to **Shotline**. macOS may ask for your password or Touch ID.

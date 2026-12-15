@@ -41,11 +41,10 @@ Mở **Ứng dụng** trong Finder và bấm đúp từng app. Biểu tượng c
 | **Menuline** | Thanh menu có thêm hai mục nhỏ: vạch ngăn **\|** và mũi tên **‹ ›**. Giữ **⌘** và kéo các biểu tượng không cần sang **bên trái vạch ngăn**, rồi bấm mũi tên để ẩn chúng. |
 | **Crispline** | Cắm màn hình ngoài, bấm **biểu tượng màn hình** trên thanh menu và chọn một cỡ dưới tên màn hình. Bấm **Giữ** khi được hỏi; nếu màn hình trông không ổn, cứ chờ 15 giây là nó tự quay lại như cũ. |
 | **Clipline** | Sao chép vài thứ như bình thường, rồi nhấn **⌃⌥V**, chọn một mục và nhấn **Return**. Lần đầu, app hỏi quyền Trợ năng để dán giúp bạn. Không cấp thì mục đó chỉ được sao chép, bạn tự nhấn ⌘V. |
-| **Shotline** | Nhấn **⌃⌥S** rồi kéo chọn một vùng màn hình. Lần đầu, app hỏi quyền **Ghi màn hình**: bật lên, rồi thoát và mở lại Shotline (trong Cài đặt của Shotline có nút **Thoát và mở lại**). |
+| **Shotline** | Nhấn **⇧⌘2** rồi kéo chọn một vùng màn hình. Lần đầu, app hỏi quyền **Ghi màn hình**: bật lên, rồi thoát và mở lại Shotline (trong Cài đặt của Shotline có nút **Thoát và mở lại**). |
 
 macOS hỏi các quyền này vì những app này làm việc với cửa sổ của app khác hoặc với màn hình. Từng quyền được giải thích kỹ trong [hướng dẫn cấp quyền](install-mac-apps.vi.md), kèm cách xử lý khi đã bật quyền mà app vẫn không chạy.
 
-> ⚠️ **Dùng cả Taskline và Shotline:** cả hai mặc định đều dùng **⌃⌥S** và **⌃⌥T**. Với Taskline, đó là mở menu Start và ẩn/hiện thanh tác vụ; với Shotline, đó là chụp màn hình và lấy chữ. Nếu dùng cả hai, mở **Shotline → Cài đặt → Phím tắt** và chọn phím khác, ví dụ **⇧⌘2** để chụp màn hình.
 
 ## 3. Bảng phím tắt
 
@@ -60,8 +59,8 @@ macOS hỏi các quyền này vì những app này làm việc với cửa sổ 
 | Menuline | ⌃⌥M | Hiện hoặc ẩn các biểu tượng đã giấu |
 | Crispline | ⌃⌥⌘↑ / ⌃⌥⌘↓ | Sáng hơn / tối hơn (màn hình đang có con trỏ) |
 | Clipline | ⌃⌥V | Mở lịch sử sao chép (gõ để tìm, Return để dán, ⌘1–9 cho 9 mục đầu) |
-| Shotline | ⌃⌥S | Chụp màn hình: kéo chọn vùng hoặc bấm vào một cửa sổ |
-| | ⌃⌥T | Lấy chữ trong một vùng màn hình |
+| Shotline | ⇧⌘2 | Chụp màn hình: kéo chọn vùng hoặc bấm vào một cửa sổ |
+| | ⌥⌘T | Lấy chữ trong một vùng màn hình |
 | | ⌃⌥⇧T | Lấy chữ lại ở đúng vùng lần trước |
 
 Phần lớn phím tắt đổi được hoặc tắt được trong **Cài đặt** của từng app (bấm biểu tượng của app trên thanh menu, chọn **Cài đặt…**).
@@ -101,6 +100,6 @@ rm -rf ~/Library/Application\ Support/Clipline
 - Nếu Menuline đang giấu biểu tượng đó, bấm mũi tên **‹ ›** hoặc nhấn **⌃⌥M**.
 - Lúc nào bạn cũng có thể mở lại app từ Ứng dụng để vào Cài đặt.
 
-**Phím tắt không chạy.** Có thể app khác đang dùng cùng tổ hợp phím (xem lưu ý về Taskline và Shotline ở trên). Chọn phím tắt khác trong Cài đặt của app.
+**Phím tắt không chạy.** Có thể app khác đang dùng cùng tổ hợp phím. Chọn phím tắt khác trong Cài đặt của app.
 
 **Lỗi khác.** Mở một issue trên trang GitHub của app (**Issues → New issue**), ghi phiên bản macOS và những gì bạn thấy. Có ảnh chụp càng tốt.

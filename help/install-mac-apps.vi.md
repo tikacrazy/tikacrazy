@@ -60,7 +60,7 @@ Nếu app chưa có trong danh sách, bấm **+** ở dưới, chọn app trong 
 
 ## 3. Cho phép Ghi màn hình (Shotline)
 
-Shotline sẽ hỏi vào lần đầu bạn nhấn `⌃⌥S` hoặc `⌃⌥T`. Để bật:
+Shotline sẽ hỏi vào lần đầu bạn nhấn `⇧⌘2` hoặc `⌥⌘T`. Để bật:
 
 1. Bấm **Mở Cài đặt** trong thông báo, hoặc tự mở **Cài đặt hệ thống → Quyền riêng tư & Bảo mật → Ghi màn hình và âm thanh hệ thống** (Screen & System Audio Recording).
 2. Bật công tắc cạnh **Shotline**. macOS có thể hỏi mật khẩu hoặc Touch ID.
