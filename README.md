@@ -20,16 +20,17 @@
 | [**Menuline**](https://github.com/tikacrazy/menuline) ![latest version](https://img.shields.io/github/v/release/tikacrazy/menuline?style=flat-square&label=&color=0EA5E9) | Hide the menu bar icons you don't need: one click or ⌃⌥M, show on hover, an "always hidden" section, notch warning. No permissions | [🌐 Website](https://tikacrazy.github.io/menuline/) · [⬇️ Download](https://github.com/tikacrazy/menuline/releases/latest) |
 | [**Crispline**](https://github.com/tikacrazy/crispline) ![latest version](https://img.shields.io/github/v/release/tikacrazy/crispline?style=flat-square&label=&color=2563EB) | Sharp HiDPI text and brightness control for external displays on Apple Silicon Macs: any "looks like" size, brightness and contrast sliders, ⌃⌥⌘↑/↓ shortcuts | [🌐 Website](https://tikacrazy.github.io/crispline/) · [⬇️ Download](https://github.com/tikacrazy/crispline/releases/latest) |
 | [**Clipline**](https://github.com/tikacrazy/clipline) ![latest version](https://img.shields.io/github/v/release/tikacrazy/clipline?style=flat-square&label=&color=10B981) | Clipboard history for your Mac: text, images and files, ⌃⌥V to search and paste, pins, password managers skipped, everything stays on your Mac | [🌐 Website](https://tikacrazy.github.io/clipline/) · [⬇️ Download](https://github.com/tikacrazy/clipline/releases/latest) |
+| [**Shotline**](https://github.com/tikacrazy/shotline) ![latest version](https://img.shields.io/github/v/release/tikacrazy/shotline?style=flat-square&label=&color=8B5CF6) | Screenshots without the cloud: select an area or window, add arrows, boxes and pixelate, copy, save or pin it, and grab text (Vietnamese too) with ⌃⌥T | [🌐 Website](https://tikacrazy.github.io/shotline/) · [⬇️ Download](https://github.com/tikacrazy/shotline/releases/latest) |
 | [**Speedline**](https://github.com/tikacrazy/speedline) ![latest version](https://img.shields.io/github/v/release/tikacrazy/speedline?style=flat-square&label=&color=F59E0B) | A Chrome extension that plays every video at your speed: remembers each site, S/D/R keyboard shortcuts, keeps your speed when a site resets it, post dates on Facebook Reels | [🌐 Website](https://tikacrazy.github.io/speedline/) · [⬇️ Download](https://github.com/tikacrazy/speedline/releases/latest) |
 
-🍺 All four Mac apps are also on Homebrew:
+🍺 All five Mac apps are also on Homebrew:
 
 ```bash
 brew tap tikacrazy/tap && brew trust tikacrazy/tap
-brew install --cask taskline menuline crispline clipline
+brew install --cask taskline menuline crispline clipline shotline
 ```
 
-🔓 First time opening one of the Mac apps? macOS asks you to confirm it once, and Taskline (and Clipline, to paste for you) needs Accessibility access. The [step-by-step guide](help/install-mac-apps.md) ([Tiếng Việt](help/install-mac-apps.vi.md)) walks you through it.
+🔓 First time opening one of the Mac apps? macOS asks you to confirm it once, Taskline (and Clipline, to paste for you) needs Accessibility access, and Shotline needs Screen Recording. The [step-by-step guide](help/install-mac-apps.md) ([Tiếng Việt](help/install-mac-apps.vi.md)) walks you through it.
 
 <!-- Thêm dự án mới vào bảng trên mỗi khi ra mắt -->
 

@@ -2,15 +2,16 @@
 
 **English** · [Tiếng Việt](install-mac-apps.vi.md)
 
-This guide covers [Taskline](https://github.com/tikacrazy/taskline), [Menuline](https://github.com/tikacrazy/menuline), [Crispline](https://github.com/tikacrazy/crispline) and [Clipline](https://github.com/tikacrazy/clipline). They are free, open source, and not notarized by Apple (notarization needs a paid Apple developer account). So macOS asks you to confirm two things that it doesn't ask for App Store apps:
+This guide covers [Taskline](https://github.com/tikacrazy/taskline), [Menuline](https://github.com/tikacrazy/menuline), [Crispline](https://github.com/tikacrazy/crispline), [Clipline](https://github.com/tikacrazy/clipline) and [Shotline](https://github.com/tikacrazy/shotline). They are free, open source, and not notarized by Apple (notarization needs a paid Apple developer account). So macOS asks you to confirm two things that it doesn't ask for App Store apps:
 
 1. That you want to open the app at all, the **first time only**.
-2. For some apps, **Accessibility** access, so the app can work with other apps' windows or keys.
+2. For some apps, **Accessibility** or **Screen Recording** access, so the app can work with other apps' windows, keys, or screen regions.
 
 | App | Open Anyway (first launch) | Accessibility | Other |
 |---|---|---|---|
 | Taskline | Yes | **Needed** to list and control windows | Asks to control Finder only when you choose Empty Trash |
 | Clipline | Yes | Optional: lets it paste for you (press ⌘V) | — |
+| Shotline | Yes | Not needed | **Screen Recording**, needed to take screenshots (not to read text from a copied image) |
 | Menuline | Yes | Not needed | — |
 | Crispline | Yes | Not needed | — |
 
@@ -53,7 +54,18 @@ If the app isn't in the list, click **+** at the bottom, pick the app in **Appli
 
 **What it's used for.** Taskline reads window titles and positions, and focuses, minimizes or closes the window you click. Clipline only presses ⌘V for you after you choose an item. Neither app reads what you type or sends anything anywhere. You can turn the switch off at any time: Taskline then shows nothing, and Clipline copies the item so you can press ⌘V yourself.
 
-## 3. Other messages you may see
+## 3. Allow Screen Recording (Shotline)
+
+Shotline asks the first time you press `⌃⌥S` or `⌃⌥T`. To turn it on:
+
+1. Click **Open Settings** in the message, or open **System Settings → Privacy & Security → Screen & System Audio Recording** yourself.
+2. Turn on the switch next to **Shotline**. macOS may ask for your password or Touch ID.
+3. **Quit and reopen Shotline** (Shotline shows a **Quit & Reopen** button in Settings) so macOS applies the permission.
+4. On macOS 15 Sequoia and later, macOS periodically asks whether you want to keep allowing Screen Recording—choose **Allow**.
+
+**What it's used for.** Shotline only captures the screen when you press a capture shortcut. Captured images stay in memory, are never saved to disk unless you click **Save**, and are never sent anywhere. You can still use **Read Text from Copied Image** without this permission.
+
+## 4. Other messages you may see
 
 - **"Background Items Added"**: shown when an app turns on Launch at Login. This is expected. You can turn it off in the app's Settings or under **System Settings → General → Login Items**.
 - **"Taskline" wants access to control "Finder"**: only when you choose **Empty Trash** in Taskline. Click **Allow** to empty the Trash from the taskbar.
@@ -61,5 +73,6 @@ If the app isn't in the list, click **+** at the bottom, pick the app in **Appli
 ## Something isn't working?
 
 - **The app is on, but Taskline shows no windows** (or Clipline doesn't paste): in **Privacy & Security → Accessibility**, select the app, click **−** to remove it, then add it again with **+** and turn it on. Quit and reopen the app.
+- **Screen Recording is on, but Shotline still can't capture**: in **Privacy & Security → Screen & System Audio Recording**, select **Shotline**, click **−** to remove it, add it again with **+** and turn it on, then quit and reopen Shotline.
 - **Open Anyway isn't there**: double-click the app again, then look again within a minute or two. Or use the Terminal command above.
 - **Still stuck?** [Open an issue](https://github.com/tikacrazy/taskline/issues) on the app's GitHub page with your macOS version and a screenshot of the message.

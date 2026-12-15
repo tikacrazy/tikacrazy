@@ -2,15 +2,16 @@
 
 [English](install-mac-apps.md) · **Tiếng Việt**
 
-Hướng dẫn này dùng cho [Taskline](https://github.com/tikacrazy/taskline), [Menuline](https://github.com/tikacrazy/menuline), [Crispline](https://github.com/tikacrazy/crispline) và [Clipline](https://github.com/tikacrazy/clipline). Các app này miễn phí, mã nguồn mở và chưa được Apple chứng nhận (muốn được chứng nhận phải trả phí tài khoản nhà phát triển Apple). Vì vậy macOS sẽ hỏi bạn xác nhận hai việc mà app trên App Store không cần:
+Hướng dẫn này dùng cho [Taskline](https://github.com/tikacrazy/taskline), [Menuline](https://github.com/tikacrazy/menuline), [Crispline](https://github.com/tikacrazy/crispline), [Clipline](https://github.com/tikacrazy/clipline) và [Shotline](https://github.com/tikacrazy/shotline). Các app này miễn phí, mã nguồn mở và chưa được Apple chứng nhận (muốn được chứng nhận phải trả phí tài khoản nhà phát triển Apple). Vì vậy macOS sẽ hỏi bạn xác nhận hai việc mà app trên App Store không cần:
 
 1. Bạn có muốn mở app này không, **chỉ lần đầu**.
-2. Với một số app, quyền **Trợ năng**, để app làm việc được với cửa sổ hoặc phím của app khác.
+2. Với một số app, quyền **Trợ năng** hoặc **Ghi màn hình**, để app làm việc được với cửa sổ, phím hoặc vùng màn hình.
 
 | App | Mở bằng mọi cách (lần đầu) | Trợ năng | Khác |
 |---|---|---|---|
 | Taskline | Có | **Bắt buộc**, để liệt kê và điều khiển cửa sổ | Chỉ hỏi quyền điều khiển Finder khi bạn chọn Dọn sạch Thùng rác |
 | Clipline | Có | Không bắt buộc: để app dán giúp bạn (nhấn ⌘V) | — |
+| Shotline | Có | Không cần | **Ghi màn hình**, cần để chụp màn hình (không cần khi đọc chữ từ ảnh đã sao chép) |
 | Menuline | Có | Không cần | — |
 | Crispline | Có | Không cần | — |
 
@@ -53,7 +54,18 @@ Nếu app chưa có trong danh sách, bấm **+** ở dưới, chọn app trong 
 
 **Quyền này dùng để làm gì.** Taskline đọc tên và vị trí cửa sổ, rồi đưa lên trước, thu nhỏ hoặc đóng cửa sổ bạn bấm. Clipline chỉ nhấn ⌘V giúp bạn sau khi bạn chọn một mục. Không app nào đọc những gì bạn gõ hay gửi gì đi đâu. Bạn có thể tắt công tắc bất cứ lúc nào: khi đó Taskline không hiện gì, còn Clipline chỉ sao chép để bạn tự nhấn ⌘V.
 
-## 3. Các thông báo khác có thể gặp
+## 3. Cho phép Ghi màn hình (Shotline)
+
+Shotline sẽ hỏi vào lần đầu bạn nhấn `⌃⌥S` hoặc `⌃⌥T`. Để bật:
+
+1. Bấm **Mở Cài đặt** trong thông báo, hoặc tự mở **Cài đặt hệ thống → Quyền riêng tư & Bảo mật → Ghi màn hình và âm thanh hệ thống** (Screen & System Audio Recording).
+2. Bật công tắc cạnh **Shotline**. macOS có thể hỏi mật khẩu hoặc Touch ID.
+3. **Thoát và mở lại Shotline** (Shotline có nút **Thoát và mở lại** trong Cài đặt) để macOS áp dụng quyền.
+4. Trên macOS 15 Sequoia trở lên, macOS thỉnh thoảng hỏi lại có tiếp tục cho phép Ghi màn hình không: chọn **Cho phép**.
+
+**Quyền này dùng để làm gì.** Shotline chỉ chụp màn hình khi bạn nhấn phím tắt chụp. Ảnh chụp chỉ nằm trong RAM, không bao giờ lưu xuống đĩa nếu bạn không bấm **Lưu**, và không gửi đi đâu. Bạn vẫn dùng được **Đọc chữ từ ảnh đã sao chép** mà không cần quyền này.
+
+## 4. Các thông báo khác có thể gặp
 
 - **"Đã thêm mục nền"** (Background Items Added): hiện khi app bật Khởi động cùng máy. Đây là bình thường. Có thể tắt trong Cài đặt của app hoặc ở **Cài đặt hệ thống → Cài đặt chung → Mục đăng nhập**.
 - **"Taskline" muốn truy cập để điều khiển "Finder"**: chỉ hiện khi bạn chọn **Dọn sạch Thùng rác** trong Taskline. Bấm **Cho phép** để dọn Thùng rác từ thanh tác vụ.
@@ -61,5 +73,6 @@ Nếu app chưa có trong danh sách, bấm **+** ở dưới, chọn app trong 
 ## Không chạy?
 
 - **Đã bật mà Taskline không hiện cửa sổ** (hoặc Clipline không dán): trong **Quyền riêng tư & Bảo mật → Trợ năng**, chọn app, bấm **−** để xoá, rồi thêm lại bằng **+** và bật lên. Thoát rồi mở lại app.
+- **Đã bật Ghi màn hình mà Shotline vẫn không chụp được**: trong **Quyền riêng tư & Bảo mật → Ghi màn hình và âm thanh hệ thống**, chọn **Shotline**, bấm **−** để xoá, thêm lại bằng **+** và bật lên, rồi thoát và mở lại Shotline.
 - **Không thấy nút Vẫn mở**: bấm đúp mở app lại, rồi xem lại trong vòng một hai phút. Hoặc dùng lệnh Terminal ở trên.
 - **Vẫn bị kẹt?** [Mở issue](https://github.com/tikacrazy/taskline/issues) trên trang GitHub của app, kèm phiên bản macOS và ảnh chụp thông báo.
