@@ -28,6 +28,8 @@ brew tap tikacrazy/tap && brew trust tikacrazy/tap
 brew install --cask taskline menuline crispline
 ```
 
+🔓 First time opening one of the Mac apps? macOS asks you to confirm it once, and Taskline needs Accessibility access. The [step-by-step guide](help/install-mac-apps.md) ([Tiếng Việt](help/install-mac-apps.vi.md)) walks you through it.
+
 <!-- Thêm dự án mới vào bảng trên mỗi khi ra mắt -->
 
 ## 🧰 Tech I use
