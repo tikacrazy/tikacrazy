@@ -28,6 +28,8 @@ Hướng dẫn này dùng cho [Taskline](https://github.com/tikacrazy/taskline),
 
 Xong: từ giờ app mở bình thường, kể cả sau khi cập nhật.
 
+> **Cài bằng lệnh cài đặt một dòng hoặc Homebrew?** Khi đó macOS không hỏi bước này, bạn chuyển thẳng sang bước 2.
+
 <details>
 <summary>Thích dùng Terminal hơn?</summary>
 

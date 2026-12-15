@@ -28,6 +28,8 @@ This guide covers [Taskline](https://github.com/tikacrazy/taskline), [Menuline](
 
 That's it: from now on the app opens normally, also after updates.
 
+> **Installed with the one-line installer or Homebrew?** Then macOS doesn't ask this, and you can skip to step 2.
+
 <details>
 <summary>Prefer the Terminal?</summary>
 

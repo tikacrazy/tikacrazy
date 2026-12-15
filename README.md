@@ -23,7 +23,15 @@
 | [**Shotline**](https://github.com/tikacrazy/shotline) ![latest version](https://img.shields.io/github/v/release/tikacrazy/shotline?style=flat-square&label=&color=8B5CF6) | Screenshots without the cloud: select an area or window, add arrows, boxes and pixelate, copy, save or pin it, and grab text (Vietnamese too) with ⌃⌥T | [🌐 Website](https://tikacrazy.github.io/shotline/) · [⬇️ Download](https://github.com/tikacrazy/shotline/releases/latest) |
 | [**Speedline**](https://github.com/tikacrazy/speedline) ![latest version](https://img.shields.io/github/v/release/tikacrazy/speedline?style=flat-square&label=&color=F59E0B) | A Chrome extension that plays every video at your speed: remembers each site, S/D/R keyboard shortcuts, keeps your speed when a site resets it, post dates on Facebook Reels | [🌐 Website](https://tikacrazy.github.io/speedline/) · [⬇️ Download](https://github.com/tikacrazy/speedline/releases/latest) |
 
-🍺 All five Mac apps are also on Homebrew:
+⚡ **Install all five Mac apps at once** (or update them later) with one line in Terminal:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/tikacrazy/tikacrazy/main/install.sh | bash
+```
+
+It downloads the latest release of each app from GitHub into Applications, and needs no password. To pick only some apps, add their names: `… | bash -s -- clipline shotline`. You can [read the script](install.sh) first.
+
+🍺 They are also on Homebrew:
 
 ```bash
 brew tap tikacrazy/tap && brew trust tikacrazy/tap
