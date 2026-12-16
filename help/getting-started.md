@@ -13,7 +13,7 @@ Small, free apps that live in your Mac's menu bar. Install them all in about a m
 | [**Shotline**](https://github.com/tikacrazy/shotline) | Screenshots with arrows, boxes, blur and text recognition | Screen Recording |
 | [**Fanline**](https://github.com/tikacrazy/fanline) | Temperatures and fan control in your menu bar | Nothing to read temperatures; fan driver (asks password) to control fans |
 
-All of them need **macOS 14 Sonoma or later**. You don't have to install all of them: see "Only some apps" below.
+Most of them need **macOS 14 Sonoma or later**; Taskline also runs on macOS 12 and Menuline on macOS 13. On an older Mac the installer skips the apps that can't run there. You don't have to install all of them: see "Only some apps" below.
 
 ## 1. Install
 

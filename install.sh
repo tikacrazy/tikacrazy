@@ -18,7 +18,6 @@ fail() { printf '❌ %s\n' "$*" >&2; exit 1; }
 
 [[ "$(uname -s)" == "Darwin" ]] || fail "These apps are for macOS."
 major="$(sw_vers -productVersion | cut -d. -f1)"
-(( major >= 14 )) || fail "macOS 14 Sonoma or later is needed (this Mac has $(sw_vers -productVersion))."
 [[ -w "$INSTALL_DIR" ]] || fail "Can't write to $INSTALL_DIR."
 
 apps=("$@")
@@ -26,17 +25,34 @@ apps=("$@")
 for a in "${apps[@]}"; do
     [[ " ${ALL_APPS[*]} " == *" $a "* ]] || fail "Unknown app \"$a\". Choose from: ${ALL_APPS[*]}"
 done
-if [[ "$(uname -m)" != "arm64" && " ${apps[*]} " == *" crispline "* ]]; then
-    say "• Skipping Crispline: it needs an Apple Silicon Mac."
-    apps=("${apps[@]/crispline}")
-fi
+# The oldest macOS each app runs on (LSMinimumSystemVersion in its Info.plist).
+min_macos() {
+    case "$1" in
+        taskline) echo 12 ;;
+        menuline) echo 13 ;;
+        *)        echo 14 ;;
+    esac
+}
+
+wanted=("${apps[@]}")
+apps=()
+for a in "${wanted[@]}"; do
+    Name="$(tr '[:lower:]' '[:upper:]' <<< "${a:0:1}")${a:1}"
+    if [[ "$a" == crispline && "$(uname -m)" != "arm64" ]]; then
+        say "• Skipping Crispline: it needs an Apple Silicon Mac."
+    elif (( major < $(min_macos "$a") )); then
+        say "• Skipping $Name: it needs macOS $(min_macos "$a") or later (this Mac has $(sw_vers -productVersion))."
+    else
+        apps+=("$a")
+    fi
+done
+(( ${#apps[@]} )) || fail "None of these apps run on this Mac."
 
 TMP="$(mktemp -d)"
 trap 'rm -rf "$TMP"' EXIT
 
 installed=()
 for app in "${apps[@]}"; do
-    [[ -n "$app" ]] || continue
     Name="$(tr '[:lower:]' '[:upper:]' <<< "${app:0:1}")${app:1}"
     say ""
     say "• $Name"
@@ -92,7 +108,8 @@ say ""
 if (( ${#installed[@]} )); then
     say "✅ Done: ${installed[*]} in $INSTALL_DIR."
     say "Open each app once from Applications. Taskline asks for Accessibility access, Clipline asks"
-    say "to paste for you, and Shotline needs Screen Recording. Step-by-step help:"
+    say "to paste for you, Shotline needs Screen Recording, and Fanline asks for your password only if"
+    say "you turn on fan control. Step-by-step help:"
     say "https://github.com/tikacrazy/tikacrazy/blob/main/help/install-mac-apps.md"
 else
     say "✅ Everything is up to date."

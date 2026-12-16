@@ -13,7 +13,7 @@ Các app nhỏ, miễn phí, nằm trên thanh menu của máy Mac. Cài cả b�
 | [**Shotline**](https://github.com/tikacrazy/shotline) | Chụp màn hình, vẽ mũi tên, khung, che vùng nhạy cảm, lấy chữ | Quyền Ghi màn hình |
 | [**Fanline**](https://github.com/tikacrazy/fanline) | Nhiệt độ và điều khiển quạt trên thanh menu | Không cần gì để xem nhiệt độ; chỉnh quạt cần cài trình điều khiển, có hỏi mật khẩu |
 
-Tất cả cần **macOS 14 Sonoma trở lên**. Không nhất thiết phải cài cả bộ: xem "Chỉ cài vài app" bên dưới.
+Phần lớn cần **macOS 14 Sonoma trở lên**; riêng Taskline chạy được từ macOS 12 và Menuline từ macOS 13. Trên máy cũ hơn, lệnh cài tự bỏ qua app không chạy được. Không nhất thiết phải cài cả bộ: xem "Chỉ cài vài app" bên dưới.
 
 ## 1. Cài đặt
 
