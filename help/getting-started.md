@@ -12,6 +12,7 @@ Small, free apps that live in your Mac's menu bar. Install them all in about a m
 | [**Clipline**](https://github.com/tikacrazy/clipline) | Keeps everything you copy and brings it back with ⌃⌥V | Accessibility, optional (to paste for you) |
 | [**Shotline**](https://github.com/tikacrazy/shotline) | Screenshots with arrows, boxes, blur and text recognition | Screen Recording |
 | [**Fanline**](https://github.com/tikacrazy/fanline) | Temperatures and fan control in your menu bar | Nothing to read temperatures; fan driver (asks password) to control fans |
+| [**Pulseline**](https://github.com/tikacrazy/pulseline) | CPU, GPU, RAM, network, disk, battery, and top apps in your menu bar | Nothing |
 
 Most of them need **macOS 14 Sonoma or later**; Taskline also runs on macOS 12 and Menuline on macOS 13. On an older Mac the installer skips the apps that can't run there. You don't have to install all of them: see "Only some apps" below.
 
@@ -44,6 +45,7 @@ Open **Applications** in Finder and double-click each app. Its icon appears in t
 | **Clipline** | Copy a few things as usual, then press **⌃⌥V**, pick one and press **Return**. The first time, it asks for Accessibility access so it can paste for you. Without it, the item is copied and you press ⌘V yourself. |
 | **Shotline** | Press **⇧⌘2** and drag over part of the screen. The first time, it asks for **Screen Recording** access: turn it on, then quit and reopen Shotline (its Settings has a **Quit & Reopen** button). |
 | **Fanline** | Temperatures appear immediately in the menu bar. To control fans, open **Settings… → Install Fan Helper…** (macOS asks for your administrator password). Quit Macs Fan Control first if you are running it. |
+| **Pulseline** | CPU, RAM, and network appear immediately in the menu bar. Click the icon to see all metrics and Top Apps (hold **⌥** for Force Quit). |
 
 macOS asks for these permissions because these apps work with other apps' windows or the screen. Each one is explained, step by step, in the [permissions guide](install-mac-apps.md), together with what to do if a switch is on but the app still can't do its job.
 

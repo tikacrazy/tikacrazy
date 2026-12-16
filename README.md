@@ -22,6 +22,7 @@
 | [**Clipline**](https://github.com/tikacrazy/clipline) ![latest version](https://img.shields.io/github/v/release/tikacrazy/clipline?style=flat-square&label=&color=10B981) | Clipboard history for your Mac: text, images and files, ⌃⌥V to search and paste, pins, password managers skipped, everything stays on your Mac | [🌐 Website](https://tikacrazy.github.io/clipline/) · [⬇️ Download](https://github.com/tikacrazy/clipline/releases/latest) |
 | [**Shotline**](https://github.com/tikacrazy/shotline) ![latest version](https://img.shields.io/github/v/release/tikacrazy/shotline?style=flat-square&label=&color=8B5CF6) | Screenshots without the cloud: select an area or window, add arrows, boxes and pixelate, copy, save or pin it, and grab text (Vietnamese too) with ⌥⌘T | [🌐 Website](https://tikacrazy.github.io/shotline/) · [⬇️ Download](https://github.com/tikacrazy/shotline/releases/latest) |
 | [**Fanline**](https://github.com/tikacrazy/fanline) ![latest version](https://img.shields.io/github/v/release/tikacrazy/fanline?style=flat-square&label=&color=EA580C) | Temperatures and fan control in your Mac menu bar: CPU, GPU, SSD & fan RPM, 3 display styles, custom fan curves, 100°C fail-safe. No password needed to monitor | [🌐 Website](https://tikacrazy.github.io/fanline/) · [⬇️ Download](https://github.com/tikacrazy/fanline/releases/latest) |
+| [**Pulseline**](https://github.com/tikacrazy/pulseline) ![latest version](https://img.shields.io/github/v/release/tikacrazy/pulseline?style=flat-square&label=&color=E11D48) | CPU, GPU, RAM, network, disk, battery & top resource-hungry apps in your Mac menu bar with safe Quit. Zero permissions, no root helper | [🌐 Website](https://tikacrazy.github.io/pulseline/) · [⬇️ Download](https://github.com/tikacrazy/pulseline/releases/latest) |
 | [**Speedline**](https://github.com/tikacrazy/speedline) ![latest version](https://img.shields.io/github/v/release/tikacrazy/speedline?style=flat-square&label=&color=F59E0B) | A Chrome extension that plays every video at your speed: remembers each site, S/D/R keyboard shortcuts, keeps your speed when a site resets it, post dates on Facebook Reels | [🌐 Website](https://tikacrazy.github.io/speedline/) · [⬇️ Download](https://github.com/tikacrazy/speedline/releases/latest) |
 
 👋 **New here?** The [getting started guide](help/getting-started.md) ([Tiếng Việt](help/getting-started.vi.md)) shows how to install the apps, what to do first in each one, all the shortcuts, and how to remove them.
@@ -38,7 +39,7 @@ It downloads the latest release of each app from GitHub into Applications, and n
 
 ```bash
 brew tap tikacrazy/tap && brew trust tikacrazy/tap
-brew install --cask taskline menuline crispline clipline shotline fanline
+brew install --cask taskline menuline crispline clipline shotline fanline pulseline
 ```
 
 🔓 First time opening one of the Mac apps? macOS asks you to confirm it once, Taskline (and Clipline, to paste for you) needs Accessibility access, and Shotline needs Screen Recording. The [step-by-step guide](help/install-mac-apps.md) ([Tiếng Việt](help/install-mac-apps.vi.md)) walks you through it.

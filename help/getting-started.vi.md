@@ -12,6 +12,7 @@ Các app nhỏ, miễn phí, nằm trên thanh menu của máy Mac. Cài cả b�
 | [**Clipline**](https://github.com/tikacrazy/clipline) | Lưu mọi thứ bạn sao chép, gọi lại bằng ⌃⌥V | Quyền Trợ năng, không bắt buộc (để dán giúp bạn) |
 | [**Shotline**](https://github.com/tikacrazy/shotline) | Chụp màn hình, vẽ mũi tên, khung, che vùng nhạy cảm, lấy chữ | Quyền Ghi màn hình |
 | [**Fanline**](https://github.com/tikacrazy/fanline) | Nhiệt độ và điều khiển quạt trên thanh menu | Không cần gì để xem nhiệt độ; chỉnh quạt cần cài trình điều khiển, có hỏi mật khẩu |
+| [**Pulseline**](https://github.com/tikacrazy/pulseline) | Theo dõi CPU, GPU, RAM, mạng, ổ đĩa, pin và app đang ngốn máy trên thanh menu | Không cần gì |
 
 Phần lớn cần **macOS 14 Sonoma trở lên**; riêng Taskline chạy được từ macOS 12 và Menuline từ macOS 13. Trên máy cũ hơn, lệnh cài tự bỏ qua app không chạy được. Không nhất thiết phải cài cả bộ: xem "Chỉ cài vài app" bên dưới.
 
@@ -44,6 +45,7 @@ Mở **Ứng dụng** trong Finder và bấm đúp từng app. Biểu tượng c
 | **Clipline** | Sao chép vài thứ như bình thường, rồi nhấn **⌃⌥V**, chọn một mục và nhấn **Return**. Lần đầu, app hỏi quyền Trợ năng để dán giúp bạn. Không cấp thì mục đó chỉ được sao chép, bạn tự nhấn ⌘V. |
 | **Shotline** | Nhấn **⇧⌘2** rồi kéo chọn một vùng màn hình. Lần đầu, app hỏi quyền **Ghi màn hình**: bật lên, rồi thoát và mở lại Shotline (trong Cài đặt của Shotline có nút **Thoát và mở lại**). |
 | **Fanline** | Nhiệt độ hiện ngay trên thanh menu. Muốn chỉnh quạt thì vào **Cài đặt… → Cài trình điều khiển quạt…**, macOS sẽ hỏi mật khẩu quản trị. Nếu đang dùng Macs Fan Control thì hãy thoát nó trước. |
+| **Pulseline** | CPU, RAM và mạng hiện ngay trên thanh menu. Bấm vào biểu tượng để xem đầy đủ chỉ số và các app đang ngốn máy (giữ **⌥** để Buộc thoát). |
 
 macOS hỏi các quyền này vì những app này làm việc với cửa sổ của app khác hoặc với màn hình. Từng quyền được giải thích kỹ trong [hướng dẫn cấp quyền](install-mac-apps.vi.md), kèm cách xử lý khi đã bật quyền mà app vẫn không chạy.
 
