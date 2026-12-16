@@ -10,7 +10,7 @@
 # Nothing else is changed, and no password is needed.
 set -euo pipefail
 
-ALL_APPS=(taskline menuline crispline clipline shotline)
+ALL_APPS=(taskline menuline crispline clipline shotline fanline)
 INSTALL_DIR="${INSTALL_DIR:-/Applications}"
 
 say()  { printf '%s\n' "$*"; }
