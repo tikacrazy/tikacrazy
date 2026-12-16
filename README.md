@@ -58,8 +58,8 @@ brew install --cask taskline menuline crispline clipline shotline fanline
 ## 📊 Stats
 
 <p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=tikacrazy&show_icons=true&hide_border=true" alt="GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tikacrazy&layout=compact&hide_border=true" alt="Top languages" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=tikacrazy&show_icons=true&hide_border=true&cache_seconds=21600" alt="GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tikacrazy&layout=compact&hide_border=true&cache_seconds=21600" alt="Top languages" />
 </p>
 
 ## ⭐ Support my work
