@@ -69,7 +69,21 @@ Shotline sẽ hỏi vào lần đầu bạn nhấn `⇧⌘2` hoặc `⌥⌘T`. �
 
 **Quyền này dùng để làm gì.** Shotline chỉ chụp màn hình khi bạn nhấn phím tắt chụp. Ảnh chụp chỉ nằm trong RAM, không bao giờ lưu xuống đĩa nếu bạn không bấm **Lưu**, và không gửi đi đâu. Bạn vẫn dùng được **Đọc chữ từ ảnh đã sao chép** mà không cần quyền này.
 
-## 4. Các thông báo khác có thể gặp
+## 4. Trình điều khiển quạt của Fanline (tuỳ chọn, chỉ khi muốn chỉnh quạt)
+
+Xem nhiệt độ và vòng quay quạt trong Fanline **không cần mật khẩu** và không cài thêm gì. Chỉ khi bạn muốn tự chỉnh tốc độ quạt mới cần vào **Fanline → Cài đặt… → Cài trình điều khiển quạt…**.
+
+- **Vì sao macOS hỏi mật khẩu:** ghi tốc độ quạt vào SMC yêu cầu quyền quản trị (root). Hộp thoại do chính macOS hiện lên; Fanline không bao giờ thấy mật khẩu của bạn.
+- **Nó cài hai tệp nào, ở đâu:**
+  - `/Library/PrivilegedHelperTools/io.github.tikacrazy.fanline.helper`
+  - `/Library/LaunchDaemons/io.github.tikacrazy.fanline.helper.plist`
+- **Cách gỡ:** bấm **Gỡ trình điều khiển quạt…** trong Cài đặt của Fanline, hoặc chạy lệnh:
+  ```bash
+  sudo launchctl bootout system/io.github.tikacrazy.fanline.helper 2>/dev/null || true
+  sudo rm -f /Library/PrivilegedHelperTools/io.github.tikacrazy.fanline.helper /Library/LaunchDaemons/io.github.tikacrazy.fanline.helper.plist
+  ```
+
+## 5. Các thông báo khác có thể gặp
 
 - **"Đã thêm mục nền"** (Background Items Added): hiện khi app bật Khởi động cùng máy. Đây là bình thường. Có thể tắt trong Cài đặt của app hoặc ở **Cài đặt hệ thống → Cài đặt chung → Mục đăng nhập**.
 - **"Taskline" muốn truy cập để điều khiển "Finder"**: chỉ hiện khi bạn chọn **Dọn sạch Thùng rác** trong Taskline. Bấm **Cho phép** để dọn Thùng rác từ thanh tác vụ.

@@ -26,7 +26,7 @@
 
 👋 **New here?** The [getting started guide](help/getting-started.md) ([Tiếng Việt](help/getting-started.vi.md)) shows how to install the apps, what to do first in each one, all the shortcuts, and how to remove them.
 
-⚡ **Install all five Mac apps at once** (or update them later) with one line in Terminal:
+⚡ **Install all of Tika Crazy's Mac apps at once** (or update them later) with one line in Terminal:
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/tikacrazy/tikacrazy/main/install.sh | bash

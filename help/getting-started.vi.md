@@ -2,7 +2,7 @@
 
 [English](getting-started.md) · **Tiếng Việt**
 
-Năm app nhỏ, miễn phí, nằm trên thanh menu của máy Mac. Cài cả bộ mất khoảng một phút, kể cả khi bạn chưa từng dùng Terminal.
+Các app nhỏ, miễn phí, nằm trên thanh menu của máy Mac. Cài cả bộ mất khoảng một phút, kể cả khi bạn chưa từng dùng Terminal.
 
 | App | Làm gì | Cần |
 |---|---|---|
@@ -11,8 +11,9 @@ Năm app nhỏ, miễn phí, nằm trên thanh menu của máy Mac. Cài cả b�
 | [**Crispline**](https://github.com/tikacrazy/crispline) | Chữ sắc nét và chỉnh độ sáng cho màn hình ngoài | Máy Mac chip Apple (M1 trở lên) |
 | [**Clipline**](https://github.com/tikacrazy/clipline) | Lưu mọi thứ bạn sao chép, gọi lại bằng ⌃⌥V | Quyền Trợ năng, không bắt buộc (để dán giúp bạn) |
 | [**Shotline**](https://github.com/tikacrazy/shotline) | Chụp màn hình, vẽ mũi tên, khung, che vùng nhạy cảm, lấy chữ | Quyền Ghi màn hình |
+| [**Fanline**](https://github.com/tikacrazy/fanline) | Nhiệt độ và điều khiển quạt trên thanh menu | Không cần gì để xem nhiệt độ; chỉnh quạt cần cài trình điều khiển, có hỏi mật khẩu |
 
-Tất cả cần **macOS 14 Sonoma trở lên**. Không nhất thiết phải cài cả năm app: xem "Chỉ cài vài app" bên dưới.
+Tất cả cần **macOS 14 Sonoma trở lên**. Không nhất thiết phải cài cả bộ: xem "Chỉ cài vài app" bên dưới.
 
 ## 1. Cài đặt
 
@@ -42,6 +43,7 @@ Mở **Ứng dụng** trong Finder và bấm đúp từng app. Biểu tượng c
 | **Crispline** | Cắm màn hình ngoài, bấm **biểu tượng màn hình** trên thanh menu và chọn một cỡ dưới tên màn hình. Bấm **Giữ** khi được hỏi; nếu màn hình trông không ổn, cứ chờ 15 giây là nó tự quay lại như cũ. |
 | **Clipline** | Sao chép vài thứ như bình thường, rồi nhấn **⌃⌥V**, chọn một mục và nhấn **Return**. Lần đầu, app hỏi quyền Trợ năng để dán giúp bạn. Không cấp thì mục đó chỉ được sao chép, bạn tự nhấn ⌘V. |
 | **Shotline** | Nhấn **⇧⌘2** rồi kéo chọn một vùng màn hình. Lần đầu, app hỏi quyền **Ghi màn hình**: bật lên, rồi thoát và mở lại Shotline (trong Cài đặt của Shotline có nút **Thoát và mở lại**). |
+| **Fanline** | Nhiệt độ hiện ngay trên thanh menu. Muốn chỉnh quạt thì vào **Cài đặt… → Cài trình điều khiển quạt…**, macOS sẽ hỏi mật khẩu quản trị. Nếu đang dùng Macs Fan Control thì hãy thoát nó trước. |
 
 macOS hỏi các quyền này vì những app này làm việc với cửa sổ của app khác hoặc với màn hình. Từng quyền được giải thích kỹ trong [hướng dẫn cấp quyền](install-mac-apps.vi.md), kèm cách xử lý khi đã bật quyền mà app vẫn không chạy.
 
@@ -76,12 +78,15 @@ Mỗi app kiểm tra bản mới mỗi ngày một lần và báo cho bạn khi 
 - **Taskline** trả Dock về như cũ khi bạn thoát app.
 - **Crispline** trả màn hình về như cũ khi bạn thoát app.
 - **Clipline** lưu lịch sử sao chép trong `~/Library/Application Support/Clipline`. Xoá thư mục đó để xoá lịch sử (trong Finder: **Đi → Đi tới thư mục…** rồi dán đường dẫn).
+- **Fanline**: nếu đã cài trình điều khiển quạt, hãy bấm **Gỡ trình điều khiển quạt…** trong Cài đặt của Fanline *trước* khi xoá `Fanline.app`.
 
-**Gỡ cả năm app:** dán đoạn dưới vào Terminal. Đoạn này thoát từng app, chuyển app vào Thùng rác (vẫn lấy lại được) và xoá lịch sử của Clipline:
+**Gỡ cả bộ app:** dán đoạn dưới vào Terminal. Đoạn này thoát từng app, chuyển app vào Thùng rác (vẫn lấy lại được), xoá lịch sử của Clipline và gỡ trình điều khiển quạt của Fanline (lệnh `sudo` sẽ hỏi mật khẩu của bạn nếu đã cài helper):
 ```bash
-for a in Taskline Menuline Crispline Clipline Shotline; do osascript -e "tell application \"$a\" to quit" 2>/dev/null; done
-for a in Taskline Menuline Crispline Clipline Shotline; do [ -d "/Applications/$a.app" ] && mv "/Applications/$a.app" ~/.Trash/; done
+for a in Taskline Menuline Crispline Clipline Shotline Fanline; do osascript -e "tell application \"$a\" to quit" 2>/dev/null; done
+for a in Taskline Menuline Crispline Clipline Shotline Fanline; do [ -d "/Applications/$a.app" ] && mv "/Applications/$a.app" ~/.Trash/; done
 rm -rf ~/Library/Application\ Support/Clipline
+sudo launchctl bootout system/io.github.tikacrazy.fanline.helper 2>/dev/null || true
+sudo rm -f /Library/PrivilegedHelperTools/io.github.tikacrazy.fanline.helper /Library/LaunchDaemons/io.github.tikacrazy.fanline.helper.plist
 ```
 
 ## Câu hỏi hay gặp
@@ -93,7 +98,7 @@ rm -rf ~/Library/Application\ Support/Clipline
 
 **Sao macOS báo không xác minh được nhà phát triển?** Apple chỉ thôi cảnh báo với app có nhà phát triển trả phí tài khoản Apple hằng năm. Các app này miễn phí nên không có tài khoản đó. Cài bằng dòng lệnh ở trên thì macOS không hiện cảnh báo này. Cài từ tệp .zip tải về thì cảnh báo hiện một lần ([cách xử lý](install-mac-apps.vi.md#1-mở-app-lần-đầu)).
 
-**Sao macOS hỏi mật khẩu?** Chỉ macOS hỏi, trong cửa sổ của chính nó, khi bạn đổi một cài đặt quyền riêng tư. App không bao giờ thấy mật khẩu đó và không bao giờ tự hỏi. Nếu cửa sổ của app nào hỏi mật khẩu, đừng gõ, và hãy báo lỗi.
+**Sao macOS hỏi mật khẩu?** Chỉ macOS hỏi, trong cửa sổ của chính nó, khi bạn đổi một cài đặt quyền riêng tư hoặc khi cài/gỡ trình điều khiển quạt của Fanline. App không bao giờ thấy mật khẩu đó và không bao giờ tự hỏi. Nếu cửa sổ của app nào hỏi mật khẩu, đừng gõ, và hãy báo lỗi.
 
 **Không thấy biểu tượng của app trên thanh menu.**
 - Có thể thanh menu đã đầy. Trên MacBook có tai thỏ, các biểu tượng không đủ chỗ sẽ bị giấu sau tai thỏ. Dùng Menuline để ẩn bớt biểu tượng không cần, hoặc thoát bớt app.

@@ -69,7 +69,21 @@ Shotline asks the first time you press `⇧⌘2` or `⌥⌘T`. To turn it on:
 
 **What it's used for.** Shotline only captures the screen when you press a capture shortcut. Captured images stay in memory, are never saved to disk unless you click **Save**, and are never sent anywhere. You can still use **Read Text from Copied Image** without this permission.
 
-## 4. Other messages you may see
+## 4. Fanline fan driver (optional, only for fan control)
+
+Reading temperatures and fan RPM in Fanline needs **no password** and installs nothing extra. If you want to change fan speeds, open **Fanline → Settings… → Install Fan Helper…**.
+
+- **Why macOS asks for your password:** controlling SMC fan speeds requires root privileges. macOS shows its own administrator prompt; Fanline never sees your password.
+- **What it installs:** two root-owned files:
+  - `/Library/PrivilegedHelperTools/io.github.tikacrazy.fanline.helper`
+  - `/Library/LaunchDaemons/io.github.tikacrazy.fanline.helper.plist`
+- **How to remove it:** click **Uninstall Fan Helper…** in Fanline's Settings, or run:
+  ```bash
+  sudo launchctl bootout system/io.github.tikacrazy.fanline.helper 2>/dev/null || true
+  sudo rm -f /Library/PrivilegedHelperTools/io.github.tikacrazy.fanline.helper /Library/LaunchDaemons/io.github.tikacrazy.fanline.helper.plist
+  ```
+
+## 5. Other messages you may see
 
 - **"Background Items Added"**: shown when an app turns on Launch at Login. This is expected. You can turn it off in the app's Settings or under **System Settings → General → Login Items**.
 - **"Taskline" wants access to control "Finder"**: only when you choose **Empty Trash** in Taskline. Click **Allow** to empty the Trash from the taskbar.

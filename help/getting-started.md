@@ -2,7 +2,7 @@
 
 **English** · [Tiếng Việt](getting-started.vi.md)
 
-Five small, free apps that live in your Mac's menu bar. Install them all in about a minute, even if you have never used Terminal.
+Small, free apps that live in your Mac's menu bar. Install them all in about a minute, even if you have never used Terminal.
 
 | App | What it does | Needs |
 |---|---|---|
@@ -11,8 +11,9 @@ Five small, free apps that live in your Mac's menu bar. Install them all in abou
 | [**Crispline**](https://github.com/tikacrazy/crispline) | Sharp text and brightness control for external displays | An Apple Silicon Mac |
 | [**Clipline**](https://github.com/tikacrazy/clipline) | Keeps everything you copy and brings it back with ⌃⌥V | Accessibility, optional (to paste for you) |
 | [**Shotline**](https://github.com/tikacrazy/shotline) | Screenshots with arrows, boxes, blur and text recognition | Screen Recording |
+| [**Fanline**](https://github.com/tikacrazy/fanline) | Temperatures and fan control in your menu bar | Nothing to read temperatures; fan driver (asks password) to control fans |
 
-All of them need **macOS 14 Sonoma or later**. You don't have to install all five: see "Only some apps" below.
+All of them need **macOS 14 Sonoma or later**. You don't have to install all of them: see "Only some apps" below.
 
 ## 1. Install
 
@@ -42,6 +43,7 @@ Open **Applications** in Finder and double-click each app. Its icon appears in t
 | **Crispline** | Connect an external display, click the **display icon** in the menu bar and pick a size under your display. Click **Keep** when asked; if the screen looks wrong, just wait 15 seconds and it goes back. |
 | **Clipline** | Copy a few things as usual, then press **⌃⌥V**, pick one and press **Return**. The first time, it asks for Accessibility access so it can paste for you. Without it, the item is copied and you press ⌘V yourself. |
 | **Shotline** | Press **⇧⌘2** and drag over part of the screen. The first time, it asks for **Screen Recording** access: turn it on, then quit and reopen Shotline (its Settings has a **Quit & Reopen** button). |
+| **Fanline** | Temperatures appear immediately in the menu bar. To control fans, open **Settings… → Install Fan Helper…** (macOS asks for your administrator password). Quit Macs Fan Control first if you are running it. |
 
 macOS asks for these permissions because these apps work with other apps' windows or the screen. Each one is explained, step by step, in the [permissions guide](install-mac-apps.md), together with what to do if a switch is on but the app still can't do its job.
 
@@ -76,12 +78,15 @@ Each app checks for a new version once a day and tells you when one is out. To u
 - **Taskline** puts the Dock back to normal when you quit it.
 - **Crispline** puts your displays back to normal when you quit it.
 - **Clipline** keeps your clipboard history in `~/Library/Application Support/Clipline`. Delete that folder to remove it (in Finder: **Go → Go to Folder…** and paste the path).
+- **Fanline**: if you installed the fan helper, click **Uninstall Fan Helper…** in Fanline's Settings *before* moving `Fanline.app` to the Trash.
 
-**All five:** quit each app, then paste this in Terminal. It moves them to the Trash (so you can still take them back) and removes Clipline's history:
+**All of them:** quit each app, then paste this in Terminal. It moves them to the Trash (so you can still take them back), removes Clipline's history, and removes Fanline's helper (asks for your password if installed):
 ```bash
-for a in Taskline Menuline Crispline Clipline Shotline; do osascript -e "tell application \"$a\" to quit" 2>/dev/null; done
-for a in Taskline Menuline Crispline Clipline Shotline; do [ -d "/Applications/$a.app" ] && mv "/Applications/$a.app" ~/.Trash/; done
+for a in Taskline Menuline Crispline Clipline Shotline Fanline; do osascript -e "tell application \"$a\" to quit" 2>/dev/null; done
+for a in Taskline Menuline Crispline Clipline Shotline Fanline; do [ -d "/Applications/$a.app" ] && mv "/Applications/$a.app" ~/.Trash/; done
 rm -rf ~/Library/Application\ Support/Clipline
+sudo launchctl bootout system/io.github.tikacrazy.fanline.helper 2>/dev/null || true
+sudo rm -f /Library/PrivilegedHelperTools/io.github.tikacrazy.fanline.helper /Library/LaunchDaemons/io.github.tikacrazy.fanline.helper.plist
 ```
 
 ## Questions
@@ -90,7 +95,7 @@ rm -rf ~/Library/Application\ Support/Clipline
 
 **Why does macOS warn that it can't verify the developer?** Apple only stops warning about apps whose developer pays for a yearly Apple developer account. These apps are free and don't have one. Installed with the line above, macOS doesn't show this warning; installed from a downloaded .zip, it shows it once ([what to do](install-mac-apps.md#1-open-the-app-the-first-time)).
 
-**Why did macOS ask for my password?** Only macOS asks, in its own window, when you change a privacy setting. The apps never see it and never ask for it themselves. If an app window ever asks for your password, don't type it and please report it.
+**Why did macOS ask for my password?** Only macOS asks, in its own window, when you change a privacy setting or when you install/remove Fanline's privileged fan helper. The apps never see your password. If an app window ever asks for your password, don't type it and please report it.
 
 **I can't see an app's icon in the menu bar.** The menu bar may be full: on MacBooks with a notch, icons that don't fit are hidden behind the notch. Use Menuline to hide the icons you don't need, or quit some apps. If Menuline is hiding the icon, click its arrow **‹ ›** or press **⌃⌥M**. You can always open an app's Settings by opening the app again from Applications.
 
