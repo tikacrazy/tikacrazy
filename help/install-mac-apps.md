@@ -11,7 +11,7 @@ This guide covers [Taskline](https://github.com/tikacrazy/taskline), [Menuline](
 
 | App | Open Anyway (first launch) | Accessibility | Other |
 |---|---|---|---|
-| Taskline | Yes | **Needed** to list and control windows | Asks to control Finder only when you choose Empty Trash |
+| Taskline | Yes | **Needed** to list and control windows | **Screen Recording**, optional: window thumbnails in the ⌥⇥ switcher. Asks to control Finder only when you choose Empty Trash |
 | Clipline | Yes | Optional: lets it paste for you (press ⌘V) | — |
 | Shotline | Yes | Not needed | **Screen Recording**, needed to take screenshots (not to read text from a copied image) |
 | Menuline | Yes | Not needed | — |
@@ -56,9 +56,9 @@ The app asks the first time it needs it. To turn it on:
 
 If the app isn't in the list, click **+** at the bottom, pick the app in **Applications**, and turn it on.
 
-**What it's used for.** Taskline reads window titles and positions, and focuses, minimizes or closes the window you click. Clipline only presses ⌘V for you after you choose an item. Neither app reads what you type or sends anything anywhere. You can turn the switch off at any time: Taskline then shows nothing, and Clipline copies the item so you can press ⌘V yourself.
+**What it's used for.** Taskline reads window titles and positions, and focuses, minimizes or closes the window you choose. If you pick ⌘⇥ as its window switcher shortcut, it also catches that one key combination (and ⌘\`). Clipline only presses ⌘V for you after you choose an item. Neither app records what you type or sends anything anywhere. You can turn the switch off at any time: Taskline then shows nothing, and Clipline copies the item so you can press ⌘V yourself.
 
-## 3. Allow Screen Recording (Shotline)
+## 3. Allow Screen Recording (Shotline, Taskline thumbnails)
 
 Shotline asks the first time you press `⇧⌘2` or `⌥⌘T`. To turn it on:
 
@@ -68,6 +68,8 @@ Shotline asks the first time you press `⇧⌘2` or `⌥⌘T`. To turn it on:
 4. On macOS 15 Sequoia and later, macOS periodically asks whether you want to keep allowing Screen Recording—choose **Allow**.
 
 **What it's used for.** Shotline only captures the screen when you press a capture shortcut. Captured images stay in memory, are never saved to disk unless you click **Save**, and are never sent anywhere. You can still use **Read Text from Copied Image** without this permission.
+
+**Taskline (optional).** The ⌥⇥ window switcher works without this permission and shows app icons. To see window thumbnails, click **Turn On…** next to **Window thumbnails** in Taskline's Settings, turn on the switch next to **Taskline**, then quit and reopen Taskline. Thumbnails are taken only while the switcher is open or you point at a taskbar button, stay in memory, and are never saved or sent anywhere.
 
 ## 4. Fanline fan driver (optional, only for fan control)
 

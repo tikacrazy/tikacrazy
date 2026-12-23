@@ -11,7 +11,7 @@ Hướng dẫn này dùng cho [Taskline](https://github.com/tikacrazy/taskline),
 
 | App | Mở bằng mọi cách (lần đầu) | Trợ năng | Khác |
 |---|---|---|---|
-| Taskline | Có | **Bắt buộc**, để liệt kê và điều khiển cửa sổ | Chỉ hỏi quyền điều khiển Finder khi bạn chọn Dọn sạch Thùng rác |
+| Taskline | Có | **Bắt buộc**, để liệt kê và điều khiển cửa sổ | **Ghi màn hình**, không bắt buộc: để hiện ảnh thu nhỏ khi chuyển cửa sổ bằng ⌥⇥. Chỉ hỏi quyền điều khiển Finder khi bạn chọn Dọn sạch Thùng rác |
 | Clipline | Có | Không bắt buộc: để app dán giúp bạn (nhấn ⌘V) | — |
 | Shotline | Có | Không cần | **Ghi màn hình**, cần để chụp màn hình (không cần khi đọc chữ từ ảnh đã sao chép) |
 | Menuline | Có | Không cần | — |
@@ -56,9 +56,9 @@ App sẽ hỏi vào lần đầu cần dùng. Để bật:
 
 Nếu app chưa có trong danh sách, bấm **+** ở dưới, chọn app trong **Ứng dụng** rồi bật lên.
 
-**Quyền này dùng để làm gì.** Taskline đọc tên và vị trí cửa sổ, rồi đưa lên trước, thu nhỏ hoặc đóng cửa sổ bạn bấm. Clipline chỉ nhấn ⌘V giúp bạn sau khi bạn chọn một mục. Không app nào đọc những gì bạn gõ hay gửi gì đi đâu. Bạn có thể tắt công tắc bất cứ lúc nào: khi đó Taskline không hiện gì, còn Clipline chỉ sao chép để bạn tự nhấn ⌘V.
+**Quyền này dùng để làm gì.** Taskline đọc tên và vị trí cửa sổ, rồi đưa lên trước, thu nhỏ hoặc đóng cửa sổ bạn chọn. Nếu bạn chọn ⌘⇥ làm phím chuyển cửa sổ, Taskline bắt thêm đúng tổ hợp đó (và ⌘\`). Clipline chỉ nhấn ⌘V giúp bạn sau khi bạn chọn một mục. Không app nào ghi lại những gì bạn gõ hay gửi gì đi đâu. Bạn có thể tắt công tắc bất cứ lúc nào: khi đó Taskline không hiện gì, còn Clipline chỉ sao chép để bạn tự nhấn ⌘V.
 
-## 3. Cho phép Ghi màn hình (Shotline)
+## 3. Cho phép Ghi màn hình (Shotline, ảnh thu nhỏ của Taskline)
 
 Shotline sẽ hỏi vào lần đầu bạn nhấn `⇧⌘2` hoặc `⌥⌘T`. Để bật:
 
@@ -68,6 +68,8 @@ Shotline sẽ hỏi vào lần đầu bạn nhấn `⇧⌘2` hoặc `⌥⌘T`. �
 4. Trên macOS 15 Sequoia trở lên, macOS thỉnh thoảng hỏi lại có tiếp tục cho phép Ghi màn hình không: chọn **Cho phép**.
 
 **Quyền này dùng để làm gì.** Shotline chỉ chụp màn hình khi bạn nhấn phím tắt chụp. Ảnh chụp chỉ nằm trong RAM, không bao giờ lưu xuống đĩa nếu bạn không bấm **Lưu**, và không gửi đi đâu. Bạn vẫn dùng được **Đọc chữ từ ảnh đã sao chép** mà không cần quyền này.
+
+**Taskline (không bắt buộc).** Không cấp quyền này thì ⌥⇥ vẫn chuyển cửa sổ được, chỉ hiện biểu tượng app. Muốn thấy ảnh thu nhỏ, bấm **Bật…** ở dòng **Ảnh thu nhỏ cửa sổ** trong Cài đặt của Taskline, bật công tắc cạnh **Taskline**, rồi thoát và mở lại Taskline. Ảnh chỉ được chụp khi bảng chuyển cửa sổ đang mở hoặc khi bạn rê chuột lên nút trên thanh tác vụ, chỉ nằm trong RAM, không bao giờ được lưu hay gửi đi đâu.
 
 ## 4. Trình điều khiển quạt của Fanline (tuỳ chọn, chỉ khi muốn chỉnh quạt)
 

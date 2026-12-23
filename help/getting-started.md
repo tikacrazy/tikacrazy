@@ -6,7 +6,7 @@ Small, free apps that live in your Mac's menu bar. Install them all in about a m
 
 | App | What it does | Needs |
 |---|---|---|
-| [**Taskline**](https://github.com/tikacrazy/taskline) | A Windows-style taskbar: one button per window, a Start menu with search | Accessibility access |
+| [**Taskline**](https://github.com/tikacrazy/taskline) | A Windows-style taskbar: one button per window, a Start menu with search, and ⌥⇥ to switch windows | Accessibility access; Screen Recording is optional (window thumbnails) |
 | [**Menuline**](https://github.com/tikacrazy/menuline) | Hides the menu bar icons you don't need | Nothing |
 | [**Crispline**](https://github.com/tikacrazy/crispline) | Sharp text and brightness control for external displays | An Apple Silicon Mac |
 | [**Clipline**](https://github.com/tikacrazy/clipline) | Keeps everything you copy and brings it back with ⌃⌥V | Accessibility, optional (to paste for you) |
@@ -39,7 +39,7 @@ Open **Applications** in Finder and double-click each app. Its icon appears in t
 
 | App | First thing to do |
 |---|---|
-| **Taskline** | macOS asks for **Accessibility** access: click **Open System Settings** and turn Taskline on. The taskbar appears at the bottom of the screen. Taskline hides the Dock so it doesn't cover the taskbar; you can change that in its Settings. |
+| **Taskline** | macOS asks for **Accessibility** access: click **Open System Settings** and turn Taskline on. The taskbar appears at the bottom of the screen. Taskline hides the Dock so it doesn't cover the taskbar; you can change that in its Settings. Then hold **⌥** and press **⇥** to switch windows; to see thumbnails instead of icons, click **Turn On…** next to **Window thumbnails** in its Settings. |
 | **Menuline** | Two small items appear in the menu bar: a divider **\|** and an arrow **‹ ›**. Hold **⌘** and drag the icons you don't need to the **left of the divider**, then click the arrow to hide them. |
 | **Crispline** | Connect an external display, click the **display icon** in the menu bar and pick a size under your display. Click **Keep** when asked; if the screen looks wrong, just wait 15 seconds and it goes back. |
 | **Clipline** | Copy a few things as usual, then press **⌃⌥V**, pick one and press **Return**. The first time, it asks for Accessibility access so it can paste for you. Without it, the item is copied and you press ⌘V yourself. |
@@ -60,6 +60,8 @@ macOS asks for these permissions because these apps work with other apps' window
 | | ⌃⌥1 … ⌃⌥9 | Switch to taskbar button 1 to 9 |
 | | ⌃⌥D | Show the desktop |
 | | ⌃⌥T | Show or hide the taskbar |
+| | ⌥⇥ | Switch windows: hold ⌥, press ⇥ to move, let go to switch. While it's open, S searches, W closes, M minimizes |
+| | ⌥\` | Switch between windows of the current app |
 | Menuline | ⌃⌥M | Show or hide the hidden icons |
 | Crispline | ⌃⌥⌘↑ / ⌃⌥⌘↓ | Brighter / darker (the display under the pointer) |
 | Clipline | ⌃⌥V | Open the clipboard history (type to search, Return to paste, ⌘1–9 for the first nine) |
@@ -84,8 +86,8 @@ Each app checks for a new version once a day and tells you when one is out. To u
 
 **All of them:** quit each app, then paste this in Terminal. It moves them to the Trash (so you can still take them back), removes Clipline's history, and removes Fanline's helper (asks for your password if installed):
 ```bash
-for a in Taskline Menuline Crispline Clipline Shotline Fanline; do osascript -e "tell application \"$a\" to quit" 2>/dev/null; done
-for a in Taskline Menuline Crispline Clipline Shotline Fanline; do [ -d "/Applications/$a.app" ] && mv "/Applications/$a.app" ~/.Trash/; done
+for a in Taskline Menuline Crispline Clipline Shotline Fanline Pulseline; do osascript -e "tell application \"$a\" to quit" 2>/dev/null; done
+for a in Taskline Menuline Crispline Clipline Shotline Fanline Pulseline; do [ -d "/Applications/$a.app" ] && mv "/Applications/$a.app" ~/.Trash/; done
 rm -rf ~/Library/Application\ Support/Clipline
 sudo launchctl bootout system/io.github.tikacrazy.fanline.helper 2>/dev/null || true
 sudo rm -f /Library/PrivilegedHelperTools/io.github.tikacrazy.fanline.helper /Library/LaunchDaemons/io.github.tikacrazy.fanline.helper.plist

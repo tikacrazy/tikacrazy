@@ -6,7 +6,7 @@ Các app nhỏ, miễn phí, nằm trên thanh menu của máy Mac. Cài cả b�
 
 | App | Làm gì | Cần |
 |---|---|---|
-| [**Taskline**](https://github.com/tikacrazy/taskline) | Thanh tác vụ kiểu Windows: mỗi cửa sổ một nút, có menu Start để tìm app | Quyền Trợ năng |
+| [**Taskline**](https://github.com/tikacrazy/taskline) | Thanh tác vụ kiểu Windows: mỗi cửa sổ một nút, có menu Start để tìm app, và ⌥⇥ để chuyển cửa sổ | Quyền Trợ năng; quyền Ghi màn hình không bắt buộc (để hiện ảnh thu nhỏ cửa sổ) |
 | [**Menuline**](https://github.com/tikacrazy/menuline) | Ẩn các biểu tượng không cần trên thanh menu | Không cần gì |
 | [**Crispline**](https://github.com/tikacrazy/crispline) | Chữ sắc nét và chỉnh độ sáng cho màn hình ngoài | Máy Mac chip Apple (M1 trở lên) |
 | [**Clipline**](https://github.com/tikacrazy/clipline) | Lưu mọi thứ bạn sao chép, gọi lại bằng ⌃⌥V | Quyền Trợ năng, không bắt buộc (để dán giúp bạn) |
@@ -39,7 +39,7 @@ Mở **Ứng dụng** trong Finder và bấm đúp từng app. Biểu tượng c
 
 | App | Việc đầu tiên |
 |---|---|
-| **Taskline** | macOS hỏi quyền **Trợ năng**: bấm **Mở Cài đặt hệ thống** rồi bật Taskline. Thanh tác vụ hiện ở cuối màn hình. Taskline tự ẩn Dock để Dock không che thanh tác vụ; có thể đổi lại trong Cài đặt của Taskline. |
+| **Taskline** | macOS hỏi quyền **Trợ năng**: bấm **Mở Cài đặt hệ thống** rồi bật Taskline. Thanh tác vụ hiện ở cuối màn hình. Taskline tự ẩn Dock để Dock không che thanh tác vụ; có thể đổi lại trong Cài đặt của Taskline. Sau đó giữ **⌥** và nhấn **⇥** để chuyển cửa sổ; muốn thấy ảnh thu nhỏ thay cho biểu tượng, bấm **Bật…** ở dòng **Ảnh thu nhỏ cửa sổ** trong Cài đặt. |
 | **Menuline** | Thanh menu có thêm hai mục nhỏ: vạch ngăn **\|** và mũi tên **‹ ›**. Giữ **⌘** và kéo các biểu tượng không cần sang **bên trái vạch ngăn**, rồi bấm mũi tên để ẩn chúng. |
 | **Crispline** | Cắm màn hình ngoài, bấm **biểu tượng màn hình** trên thanh menu và chọn một cỡ dưới tên màn hình. Bấm **Giữ** khi được hỏi; nếu màn hình trông không ổn, cứ chờ 15 giây là nó tự quay lại như cũ. |
 | **Clipline** | Sao chép vài thứ như bình thường, rồi nhấn **⌃⌥V**, chọn một mục và nhấn **Return**. Lần đầu, app hỏi quyền Trợ năng để dán giúp bạn. Không cấp thì mục đó chỉ được sao chép, bạn tự nhấn ⌘V. |
@@ -60,6 +60,8 @@ macOS hỏi các quyền này vì những app này làm việc với cửa sổ 
 | | ⌃⌥1 … ⌃⌥9 | Chuyển sang nút thứ 1 tới 9 trên thanh tác vụ |
 | | ⌃⌥D | Hiện màn hình nền |
 | | ⌃⌥T | Ẩn hoặc hiện thanh tác vụ |
+| | ⌥⇥ | Chuyển cửa sổ: giữ ⌥, nhấn ⇥ để chọn, thả ra để chuyển. Khi bảng đang mở: S để tìm, W để đóng, M để thu nhỏ |
+| | ⌥\` | Chuyển giữa các cửa sổ của app đang dùng |
 | Menuline | ⌃⌥M | Hiện hoặc ẩn các biểu tượng đã giấu |
 | Crispline | ⌃⌥⌘↑ / ⌃⌥⌘↓ | Sáng hơn / tối hơn (màn hình đang có con trỏ) |
 | Clipline | ⌃⌥V | Mở lịch sử sao chép (gõ để tìm, Return để dán, ⌘1–9 cho 9 mục đầu) |
@@ -84,8 +86,8 @@ Mỗi app kiểm tra bản mới mỗi ngày một lần và báo cho bạn khi 
 
 **Gỡ cả bộ app:** dán đoạn dưới vào Terminal. Đoạn này thoát từng app, chuyển app vào Thùng rác (vẫn lấy lại được), xoá lịch sử của Clipline và gỡ trình điều khiển quạt của Fanline (lệnh `sudo` sẽ hỏi mật khẩu của bạn nếu đã cài helper):
 ```bash
-for a in Taskline Menuline Crispline Clipline Shotline Fanline; do osascript -e "tell application \"$a\" to quit" 2>/dev/null; done
-for a in Taskline Menuline Crispline Clipline Shotline Fanline; do [ -d "/Applications/$a.app" ] && mv "/Applications/$a.app" ~/.Trash/; done
+for a in Taskline Menuline Crispline Clipline Shotline Fanline Pulseline; do osascript -e "tell application \"$a\" to quit" 2>/dev/null; done
+for a in Taskline Menuline Crispline Clipline Shotline Fanline Pulseline; do [ -d "/Applications/$a.app" ] && mv "/Applications/$a.app" ~/.Trash/; done
 rm -rf ~/Library/Application\ Support/Clipline
 sudo launchctl bootout system/io.github.tikacrazy.fanline.helper 2>/dev/null || true
 sudo rm -f /Library/PrivilegedHelperTools/io.github.tikacrazy.fanline.helper /Library/LaunchDaemons/io.github.tikacrazy.fanline.helper.plist
